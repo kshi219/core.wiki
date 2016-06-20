@@ -20,3 +20,4 @@
 - correct splitter premature exit bug
 - study NTS
 - integrate with NTS
+- Investigate Robustness of peer finding own private endpoint
