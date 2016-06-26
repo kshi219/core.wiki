@@ -52,7 +52,7 @@ This week's commit: ([commit] https://github.com/kshi219/core/commit/8178a546ac8
 
 ## Week 13
 - [ ] produce detailed documentation on work done for miscellaneous ideas 
-- [ ] final wrap up
+- [ ] final wrap up: clean up code, write any missing tests, edit overall documentation.
 
 
 
