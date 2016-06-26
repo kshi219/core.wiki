@@ -15,9 +15,16 @@
 ## Week 4
 - [X] implement "bare-bones" functionality of EMS protocol...but somehow splitter exits prematurely, no clear error outputs...will debug next week ([commits](https://github.com/kshi219/core/commit/0cf374dd63224697be9101ccb03b57a8f4e45760)).
 
+## Week 5
+-[X] debugged premature splitter exit, conducted test using public server, splitter will now properly send out private endpoint of a peer if that peer is behind the same NAT router as the target peer. see ([test_output] https://github.com/kshi219/p2pspTest) folder in test repository for test outputs and description of methodology.
+This week's commit: ([commit] https://github.com/kshi219/core/commit/8178a546ac8da698d3dc138d59a462190040c57c)
+
+## Week 6
+-[] one observed problem is when testing on the remote public server, UDP messages (chunks, hellos) are unable to make it to the recipient, need to investigate causes.
+
+
 
 ##ToDo
-- correct splitter premature exit bug
 - study NTS
 - integrate with NTS
 - Investigate Robustness of peer finding own private endpoint
