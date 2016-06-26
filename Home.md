@@ -28,5 +28,5 @@ This week's commit: ([commit] https://github.com/kshi219/core/commit/8178a546ac8
 - study NTS
 - integrate with NTS
 - Investigate Robustness of peer finding own private endpoint
--Please think about if the EMS monitor should have more functionality than the DBS monitor, or not (i.e. if EMS has to add additional functionality to the monitor), and if not, take care that `Monitor_EMS` does not just inherit everything from `Peer_EMS`.
--Test if a peer identifies another peer behind the same NAT correctly towards the splitter. E.g. a chunk got lost, then the receiving peer has to report the sending peer towards the splitter. Make sure (test) that this peer identification is correct (map the local endpoint to the public endpoint, either at the receiving peer itself, or at the splitter).
+- Please think about if the EMS monitor should have more functionality than the DBS monitor, or not (i.e. if EMS has to add additional functionality to the monitor), and if not, take care that `Monitor_EMS` does not just inherit everything from `Peer_EMS`.
+- Test if a peer identifies another peer behind the same NAT correctly towards the splitter. E.g. a chunk got lost, then the receiving peer has to report the sending peer towards the splitter. Make sure (test) that this peer identification is correct (map the local endpoint to the public endpoint, either at the receiving peer itself, or at the splitter).
