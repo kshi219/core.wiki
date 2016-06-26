@@ -20,7 +20,7 @@
 This week's commit: ([commit] https://github.com/kshi219/core/commit/8178a546ac8da698d3dc138d59a462190040c57c)
 
 ## Week 6
-- [] one observed problem is when testing on the remote public server, UDP messages (chunks, hellos) are unable to make it to the recipient, need to investigate causes.
+- [ ] one observed problem is when testing on the remote public server, UDP messages (chunks, hellos) are unable to make it to the recipient, need to investigate causes.
 
 
 
