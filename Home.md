@@ -20,13 +20,44 @@
 This week's commit: ([commit] https://github.com/kshi219/core/commit/8178a546ac8da698d3dc138d59a462190040c57c)
 
 ## Week 6
-- [ ] one observed problem is when testing on the remote public server, UDP messages (chunks, hellos) are unable to make it to the recipient, need to investigate causes.
+- [ ] one observed problem is when testing on the remote public server, UDP messages (chunks, hellos) are unable to make it to the recipient, debug this problem, as well test Case 2 with monitor at the splitter
+- [ ] Test + implement if missing: correct peer identification of another peer towards the splitter (splitter gets the target peer's public address. E.g. a chunk got lost, then the receiving peer has to report the sending peer towards the splitter. Make sure (test) that this peer identification is correct (map the local endpoint to the public endpoint, either at the receiving peer itself, or at the splitter).
+- [ ] investigate possible additional functionality for EMS monitor, perhaps add functionality to allow monitors to be behind NAT routers
+- [ ] clean up basic implementation of EMS up to this point (remove copied code etc)
+
+## Week 7
+- [ ] prepare for NTS integration, learn the details of how NTS is implemented, try to find methods which may be of use to EMS
+- [ ] learn how to write test scripts (very little experience in this regard so this may take awhile) for Travis produce some basic scripts that test the functionality implemented in EMS up to this point. As well as NTS tests (if not already covered in existing tests) for existing NTS functionality, the goal is to from here on out be able to write/run tests as each function is developed so as changes are made to more complicated parts of the code base I don't break anything implemented previously.
+
+## Week 8 (some of the ideas here are a bit speculative as I am not yet clear with NTS)
+- [ ] begin NTS integration (to me right now this seems like a very big task mainly due to the complexity of NTS)
+- [ ] this will be filled with more detail once I get familiar with NTS in Week 7, in particular from what I know right now problematic bits of NTS functionality for the integration with NTS include port prediction and placing the EMS handshake messages in context with the many NTS messages so there is no inteference/redundancy
+
+## Week 9 
+- [ ] Finish up NTS integration (I've allocated 2 weeks for this because I think it will be difficult)
+- [ ] write tests that test existing functionality as well as new combinations of EMS+NTS related scenarios
+- [ ] write documentation for everything up to this point, which should be everything needed to do for basic EMS
+
+## Week 10
+- [ ] investigate double-NAT scenarios that can be realistically addressed 
+- [ ] build local virtual double NAT test networks
+
+## Week 11
+- [ ] implement Double-NAT EMS solutions, investigate possible applications to other parts of the protocol
+- [ ] produced detailed documentation on work done for double-NAT as this will likely be just a start
+- [ ] Identify miscellaneous tasks to further complete for the last 2 weeks, one idea I have is that peers behind the same NAT device are also likely peers that are close in vicinity (in terms of HOPS) and as such should be "close" in terms of their quality of service, place in the stream etc. investigate what possible opportunities for optimization exist in this scenarios for things like handling lost chunks, reporting and kicking free-riding peers that can be handled "locally" instead of via many interactions with the splitter/monitor. Essentially optimising by doing some sort of local clustering where a local set of peers forms its own team by selecting one of their own to act as a sort of "pseudo-splitter" ([briefly described here] (http://www.ual.es/~vruiz/Investigacion/P2PSP/docs/main/WhitePaper/HTML/indexsu26.xht#x48-450007.5)) EMS seems like a good place to break large teams into smaller ones.
+
+## Week 12
+- [ ] implement viable miscellaneous ideas after discussing with mentors
+
+## Week 13
+- [ ] produce detailed documentation on work done for miscellaneous ideas 
+- [ ] final wrap up
+
 
 
 
 ##ToDo
 - study NTS
 - integrate with NTS
-- Investigate Robustness of peer finding own private endpoint
-- Please think about if the EMS monitor should have more functionality than the DBS monitor, or not (i.e. if EMS has to add additional functionality to the monitor), and if not, take care that `Monitor_EMS` does not just inherit everything from `Peer_EMS`.
-- Test if a peer identifies another peer behind the same NAT correctly towards the splitter. E.g. a chunk got lost, then the receiving peer has to report the sending peer towards the splitter. Make sure (test) that this peer identification is correct (map the local endpoint to the public endpoint, either at the receiving peer itself, or at the splitter).
+
