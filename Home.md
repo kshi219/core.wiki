@@ -21,8 +21,8 @@ This week's commit: ([commit] https://github.com/kshi219/core/commit/8178a546ac8
 
 ## Week 6
 - [ ] one observed problem is when testing on the remote public server, UDP messages (chunks, hellos) are unable to make it to the recipient, debug this problem, as well test Case 2 with monitor at the splitter
-- [ ] Test + implement if missing: correct peer identification of another peer towards the splitter (splitter gets the target peer's public address. E.g. a chunk got lost, then the receiving peer has to report the sending peer towards the splitter. Make sure (test) that this peer identification is correct (map the local endpoint to the public endpoint, either at the receiving peer itself, or at the splitter).
-- [ ] investigate possible additional functionality for EMS monitor, perhaps add functionality to allow monitors to be behind NAT routers
+- [X] Test + implement if missing: correct peer identification of another peer towards the splitter (splitter gets the target peer's public address. E.g. a chunk got lost, then the receiving peer has to report the sending peer towards the splitter. Make sure (test) that this peer identification is correct (map the local endpoint to the public endpoint, either at the receiving peer itself, or at the splitter).
+- [X] investigate possible additional functionality for EMS monitor, perhaps add functionality to allow monitors to be behind NAT routers
 - [ ] clean up basic implementation of EMS up to this point (remove copied code etc)
 
 ## Week 7
