@@ -25,7 +25,7 @@ This week's commit: ([commit] https://github.com/kshi219/core/commit/8178a546ac8
 - [ ] clean up basic implementation of EMS up to this point (remove copied code etc)
 
 ## Week 7
-- [ ] (posponed from week 6) one observed problem is when testing on the remote public server, UDP messages (chunks, hellos) are unable to make it to the recipient, debug this problem, as well test Case 2 with monitor at the splitter 
+- [ ] one observed problem is when testing on the remote public server, UDP messages (chunks, hellos) are unable to make it to the recipient, debug this problem, as well test Case 2 with monitor at the splitter (POSTPONED FROM WEEK 6)
 - [ ] prepare for NTS integration, learn the details of how NTS is implemented, try to find methods which may be of use to EMS
 - [ ] learn how to write test scripts (very little experience in this regard so this may take awhile) for Travis produce some basic scripts that test the functionality implemented in EMS up to this point. As well as NTS tests (if not already covered in existing tests) for existing NTS functionality, the goal is to from here on out be able to write/run tests as each function is developed so as changes are made to more complicated parts of the code base I don't break anything implemented previously.
 
