@@ -31,18 +31,21 @@ This week's commit: ([commit] (https://github.com/kshi219/core/commit/8178a546ac
 - [X] learn how to write test scripts (very little experience in this regard so this may take awhile) for Travis produce some basic scripts that test the functionality implemented in EMS up to this point. As well as NTS tests (if not already covered in existing tests) for existing NTS functionality, the goal is to from here on out be able to write/run tests as each function is developed so as changes are made to more complicated parts of the code base I don't break anything implemented previously.
 
 ## Week 8 (some of the ideas here are a bit speculative as I am not yet clear with NTS)
-- [ ] this will be filled with more detail once I get familiar with NTS in Week 7, in particular from what I know right now problematic bits of NTS functionality for the integration with NTS include port prediction and placing the EMS handshake messages in context with the many NTS messages so there is no inteference/redundancy
+- [X] this will be filled with more detail once I get familiar with NTS in Week 7, in particular from what I know right now problematic bits of NTS functionality for the integration with NTS include port prediction and placing the EMS handshake messages in context with the many NTS messages so there is no inteference/redundancy ([commit] (https://github.com/kshi219/core/commit/f509bc927ebe54d63146e06f9b431172f987e4d7))
 
 ## Week 9 
-- [ ] Finish up NTS integration (I've allocated 2 weeks for this because I think it will be difficult)
-- [ ] write tests that test existing functionality as well as new combinations of EMS+NTS related scenarios
-- [ ] write documentation for everything up to this point, which should be everything needed to do for basic EMS
+- [X] Finish up NTS integration (I've allocated 2 weeks for this because I think it will be difficult) ([commit] (https://github.com/kshi219/core/commit/dcdefeab87bbb74ed522441056af586be0e3e53e))
+
 
 ## Week 10
-- [ ] investigate double-NAT scenarios that can be realistically addressed 
-- [ ] build local virtual double NAT test networks
+- [ ] troubleshoot testing issues involving splitter at IO
+- [ ] write documentation for everything up to this point, which should be everything needed to do for basic EMS
+
 
 ## Week 11
+- [ ] write tests that test existing functionality as well as new combinations of EMS+NTS related scenarios
+- [ ] investigate double-NAT scenarios that can be realistically addressed 
+- [ ] build local virtual double NAT test networks
 - [ ] implement Double-NAT EMS solutions, investigate possible applications to other parts of the protocol
 - [ ] produced detailed documentation on work done for double-NAT as this will likely be just a start
 - [ ] Identify miscellaneous tasks to further complete for the last 2 weeks, one idea I have is that peers behind the same NAT device are also likely peers that are close in vicinity (in terms of HOPS) and as such should be "close" in terms of their quality of service, place in the stream etc. investigate what possible opportunities for optimization exist in this scenarios for things like handling lost chunks, reporting and kicking free-riding peers that can be handled "locally" instead of via many interactions with the splitter/monitor. Essentially optimising by doing some sort of local clustering where a local set of peers forms its own team by selecting one of their own to act as a sort of "pseudo-splitter" ([briefly described here] (http://www.ual.es/~vruiz/Investigacion/P2PSP/docs/main/WhitePaper/HTML/indexsu26.xht#x48-450007.5)) EMS seems like a good place to break large teams into smaller ones.
