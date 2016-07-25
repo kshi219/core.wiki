@@ -39,7 +39,7 @@ This week's commit: ([commit] (https://github.com/kshi219/core/commit/8178a546ac
 
 ## Week 10
 - [ ] troubleshoot testing issues involving splitter at IO
-- [ ] write documentation for everything up to this point, which should be everything needed to do for basic EMS
+- [X] write documentation for everything up to this point, which should be everything needed to do for basic EMS ([commit] (https://github.com/kshi219/core/commit/d087f62d76d6d98bd42491a83df4534e98a8f947))
 
 
 ## Week 11
