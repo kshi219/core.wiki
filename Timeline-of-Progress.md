@@ -43,15 +43,13 @@ This week's commit: ([commit] (https://github.com/kshi219/core/commit/8178a546ac
 
 
 ## Week 11
-- [ ] write tests that test existing functionality as well as new combinations of EMS+NTS related scenarios
-- [ ] investigate double-NAT scenarios that can be realistically addressed 
-- [ ] build local virtual double NAT test networks
-- [ ] implement Double-NAT EMS solutions, investigate possible applications to other parts of the protocol
-- [ ] produced detailed documentation on work done for double-NAT as this will likely be just a start
-- [ ] Identify miscellaneous tasks to further complete for the last 2 weeks, one idea I have is that peers behind the same NAT device are also likely peers that are close in vicinity (in terms of HOPS) and as such should be "close" in terms of their quality of service, place in the stream etc. investigate what possible opportunities for optimization exist in this scenarios for things like handling lost chunks, reporting and kicking free-riding peers that can be handled "locally" instead of via many interactions with the splitter/monitor. Essentially optimising by doing some sort of local clustering where a local set of peers forms its own team by selecting one of their own to act as a sort of "pseudo-splitter" ([briefly described here] (http://www.ual.es/~vruiz/Investigacion/P2PSP/docs/main/WhitePaper/HTML/indexsu26.xht#x48-450007.5)) EMS seems like a good place to break large teams into smaller ones.
+- [x] solve remaining NTS integration issues ([commit] (https://github.com/kshi219/core/commit/5b378c340e370cb4902e448e708b674ccba80c5e))
+- [ ] finish NTS test Scripts
+- [ ] investigate double-NAT scenarios that can be realistically detected
+
 
 ## Week 12
-- [ ] implement viable miscellaneous ideas after discussing with mentors
+- [ ] implement functionality to detect double NAT scenarios
 
 ## Week 13
 - [ ] produce detailed documentation on work done for miscellaneous ideas 
