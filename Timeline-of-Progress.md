@@ -44,11 +44,12 @@ This week's commit: ([commit] (https://github.com/kshi219/core/commit/8178a546ac
 
 ## Week 11
 - [x] solve remaining NTS integration issues ([commit] (https://github.com/kshi219/core/commit/5b378c340e370cb4902e448e708b674ccba80c5e))
-- [ ] finish NTS test Scripts
-- [ ] investigate double-NAT scenarios that can be realistically detected
+- [X] begin Building virtual network for EMS test scripts based on NTS work([commit] (https://github.com/kshi219/core/commit/22d97c84b5f3cb217501794911a04bf13a53c743))
+- [X] investigate double-NAT scenarios that can be realistically detected
 
 
 ## Week 12
+- [ ] EMS test scripts
 - [ ] implement functionality to detect double NAT scenarios
 
 ## Week 13
