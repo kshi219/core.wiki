@@ -49,7 +49,7 @@ This week's commit: ([commit] (https://github.com/kshi219/core/commit/8178a546ac
 
 
 ## Week 12
-- [ ] EMS test scripts
+- [X] EMS test scripts ([commit] (https://github.com/kshi219/p2psp-console/commit/2f40fc5195d190eba3ff6739385235ac28592859))
 - [X] Integration of work with main core branch ([commit] (https://github.com/kshi219/core/commit/66ebb9c30d416accb1dc12c23931d85373b5e71a))
 
 ## Week 13
