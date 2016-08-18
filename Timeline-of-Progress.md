@@ -53,7 +53,7 @@ This week's commit: ([commit] (https://github.com/kshi219/core/commit/8178a546ac
 - [X] Integration of work with main core branch ([commit] (https://github.com/kshi219/core/commit/66ebb9c30d416accb1dc12c23931d85373b5e71a))
 
 ## Week 13
-- [ ] produce detailed documentation on work done for miscellaneous ideas 
+- [ ] added case 2 of EMS testing (peers behind different NATs) ([commit] (https://github.com/kshi219/p2psp-console/commit/19d1e37b97a0b5aff78361ba58fce8adf088566e))
 - [ ] final wrap up: clean up code, write any missing tests, edit overall documentation.
 
 
