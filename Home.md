@@ -7,3 +7,5 @@ The work I have done is mostly in this forked repository as well as [here](https
 Please see here for my **timeline of progress with commit history**: [link](https://github.com/kshi219/core/wiki/Timeline-of-Progress)
 
 For your reference, the **documentation** for the work done can be found here: [link](https://github.com/kshi219/core/wiki/EMS-Documentation)
+
+Please see my original proposal here: [Google Docs Link] (https://docs.google.com/document/d/18LMkUqPPEb6tpNL0kFbkpK8yE4zCrehyJhB77d2qCo0/edit?usp=sharing)
