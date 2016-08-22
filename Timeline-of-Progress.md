@@ -55,7 +55,7 @@ This week's commit: ([commit] (https://github.com/kshi219/core/commit/8178a546ac
 ## Week 13
 - [X] added case 2 of EMS testing (peers behind different NATs) ([commit] (https://github.com/kshi219/p2psp-console/commit/19d1e37b97a0b5aff78361ba58fce8adf088566e))
 - [X] EMS test script documentation ([commit] (https://github.com/kshi219/p2psp-console/commit/96bc09d570daac0a538325ffbd5285ccf4b8d080))
-- [ ] document double NAT investigations/discussions 
+- [X] document double NAT investigations/discussions ([commit] (https://github.com/kshi219/core/wiki/Double-NAT-Brainstorming))
 - [X] final wrap up: clean up code, write any missing tests, edit overall documentation and then SUBMIT!!!
 
 
