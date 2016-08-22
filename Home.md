@@ -1,3 +1,5 @@
+# Editing GSoC 2016 project: EMS Endpoint Masquerading Set of Rules
+
 Hello and welcome to the wiki for my GSoC 2016 project with P2PSP!
 
 The work I have done is mostly in this forked repository as well as [here](https://github.com/kshi219/p2psp-console/tree/master/src/EMS_Tests) for the test scripts
