@@ -1,4 +1,4 @@
-# Editing GSoC 2016 project: EMS Endpoint Masquerading Set of Rules
+# GSoC 2016 project: EMS Endpoint Masquerading Set of Rules
 
 Hello and welcome to the wiki for my GSoC 2016 project with P2PSP!
 
